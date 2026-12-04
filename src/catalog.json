@@ -1,0 +1,399 @@
+{
+  "roles": [
+    {
+      "id": "role1",
+      "name": "Wrestler",
+      "description": "Partner communication, character, pacing, professional conduct and supervised ring training.",
+      "resources": [
+        "r1",
+        "r2",
+        "r7",
+        "r9",
+        "r10"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role2",
+      "name": "Referee",
+      "description": "APW rules, communication, positioning, timekeeper signals and stopping activity when needed.",
+      "resources": [
+        "r2",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role3",
+      "name": "Manager / valet",
+      "description": "Character, promos, approved ringside behavior and cues with talent.",
+      "resources": [
+        "r2",
+        "r7",
+        "r8"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role4",
+      "name": "Ring announcer",
+      "description": "Pronunciation, introductions, microphone handling and approved announcements.",
+      "resources": [
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role5",
+      "name": "Commentator / interviewer",
+      "description": "Names, story context, listening, pacing, microphone technique and respectful language.",
+      "resources": [
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role6",
+      "name": "Producer / booker",
+      "description": "Run-of-show planning, cues, coordination, approvals and follow-up.",
+      "resources": [
+        "r5",
+        "r6",
+        "r8",
+        "r14"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role7",
+      "name": "Camera operator / photographer",
+      "description": "Framing, sightlines, footage rights, stable shots and coordination with the director.",
+      "resources": [
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role8",
+      "name": "Video editor / streaming",
+      "description": "Media organization, backups, audio levels, caption workflow and rights-cleared broadcasts.",
+      "resources": [
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role9",
+      "name": "Sound / lighting",
+      "description": "Signal flow, sound checks, safe cable routes and operation under qualified supervision.",
+      "resources": [
+        "r3",
+        "r4",
+        "r5",
+        "r11"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role10",
+      "name": "Ring / stage crew",
+      "description": "Assigned setup tasks, equipment checks, safe lifting, clear exits and competent supervision.",
+      "resources": [
+        "r9",
+        "r10",
+        "r11"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role11",
+      "name": "Timekeeper / production runner",
+      "description": "Approved timing cues, accurate run sheets, communication and task handoffs.",
+      "resources": [
+        "r2",
+        "r5",
+        "r8"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role12",
+      "name": "Ticketing / guest services",
+      "description": "Welcoming fans, approved admission policy, accessibility, escalation and private customer information.",
+      "resources": [
+        "r8",
+        "r12",
+        "r14"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role13",
+      "name": "Merchandise / concessions",
+      "description": "Inventory, approved pricing, cash reconciliation, food hygiene and permissions for artwork.",
+      "resources": [
+        "r7",
+        "r13",
+        "r14"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role14",
+      "name": "Marketing / design / sponsorship",
+      "description": "Approved brand assets, transparent sponsorships, posting permission and audience communication.",
+      "resources": [
+        "r2",
+        "r7",
+        "r15",
+        "r16"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role15",
+      "name": "Community outreach / volunteers",
+      "description": "Inclusive event ideas, partner permission, realistic budgets, accessibility and management approval.",
+      "resources": [
+        "r2",
+        "r8",
+        "r12",
+        "r14"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    },
+    {
+      "id": "role16",
+      "name": "Event safety / security support",
+      "description": "Observe, communicate and escalate through the venue plan; never exceed assigned training or authority.",
+      "resources": [
+        "r9",
+        "r10",
+        "r11",
+        "r12"
+      ],
+      "tasks": [
+        "Read APW\u2019s assigned procedures and confirm your supervisor.",
+        "Review the linked resources and write down questions.",
+        "Practice only the tasks approved by a qualified supervisor.",
+        "Request supervisor review before taking responsibility at a live show."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "name": "Santino Bros. videos",
+      "url": "https://santinobros.net/media/video/",
+      "description": "Pro wrestling training footage for study. School tuition is separate; no unsupervised maneuvers.",
+      "access": "Free public videos",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r2",
+      "name": "Public speaking",
+      "url": "https://www.toastmasters.org/resources/public-speaking-tips",
+      "description": "Free articles on preparing and delivering speeches; club membership is separate.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r3",
+      "name": "Shure microphone guide",
+      "url": "https://www.shure.com/en-US/docs/education/microphone-techniques-for-recording",
+      "description": "Official microphone placement and recording reference.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r4",
+      "name": "Audacity help",
+      "url": "https://www.audacityteam.org/help/",
+      "description": "Free official audio editing and recording guides.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r5",
+      "name": "OBS quick start",
+      "url": "https://obsproject.com/kb/quick-start-guide",
+      "description": "Free official introduction to scenes, sources, recording and streaming.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r6",
+      "name": "DaVinci Resolve training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "description": "Official video-editing, audio and color training materials. Paid Studio features may appear.",
+      "access": "Free training materials; software editions differ",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r7",
+      "name": "Photopea lessons",
+      "url": "https://www.photopea.com/learn/",
+      "description": "Browser graphics editor documentation for layers, text, images and layouts.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r8",
+      "name": "Sportsmanship",
+      "url": "https://nfhslearn.com/courses/sportsmanship-2",
+      "description": "General school-sport conduct course; not APW referee certification or pro wrestling rules.",
+      "access": "Free course; account required",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r9",
+      "name": "HEADS UP",
+      "url": "https://www.cdc.gov/heads-up/training/index.html",
+      "description": "Concussion awareness and course links. Completion is not medical clearance.",
+      "access": "Free educational materials",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r10",
+      "name": "MRSA prevention",
+      "url": "https://www.cdc.gov/mrsa/prevention/athletes.html",
+      "description": "Official athlete hygiene and early-care guidance.",
+      "access": "Free educational materials",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r11",
+      "name": "Electrical hazard awareness",
+      "url": "https://www.osha.gov/etools/electrical-contractors",
+      "description": "Hazard awareness, not an electrician, rigging or ring-assembly qualification.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r12",
+      "name": "Service animal guidance",
+      "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+      "description": "Official visitor-access reference; confirm applicability with management.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r13",
+      "name": "Restaurant food safety",
+      "url": "https://www.cdc.gov/restaurant-food-safety/about/index.html",
+      "description": "Official food safety resources; does not replace required local permits or food-handler credentials.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r14",
+      "name": "SBA business guide",
+      "url": "https://www.sba.gov/counseling/manage-your-business/",
+      "description": "Free business operations, finance and planning references.",
+      "access": "Free reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r15",
+      "name": "HubSpot social media",
+      "url": "https://academy.hubspot.com/courses/social-media",
+      "description": "Free social media course; provider account required.",
+      "access": "Free course; account required",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "r16",
+      "name": "FTC endorsement guidance",
+      "url": "https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews",
+      "description": "Read disclosure guidance for paid, gifted and affiliate endorsements.",
+      "access": "Free official reference",
+      "checked": null
+    }
+  ]
+}

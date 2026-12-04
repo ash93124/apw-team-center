@@ -1,0 +1,4 @@
+import fs from 'node:fs';import path from 'node:path';
+const assets={};const types={'.html':'text/html;charset=utf-8','.js':'application/javascript','.css':'text/css;charset=utf-8','.json':'application/json'};
+function add(dir,prefix=''){for(const name of fs.readdirSync(dir)){const file=path.join(dir,name);if(fs.statSync(file).isDirectory()){add(file,prefix+'/'+name);continue}const type=types[path.extname(name)];if(type&&!['catalog.json','policy.json'].includes(name))assets[prefix+'/'+name]={body:fs.readFileSync(file,'utf8'),type}}}
+add('src');const code='const ASSETS='+JSON.stringify(assets)+';\nconst CATALOG='+fs.readFileSync('src/catalog.json','utf8')+';\nconst POLICY='+fs.readFileSync('src/policy.json','utf8')+';\n'+fs.readFileSync('src/server.mjs','utf8');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/worker.mjs',code);console.log('Built private APW Team Center.');

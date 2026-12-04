@@ -1,0 +1,1 @@
+{"name":"apw-team-center","main":"dist/worker.mjs","compatibility_date":"2026-12-04","workers_dev":true,"r2_buckets":[{"binding":"BUCKET","bucket_name":"apw-team-private-data"}]}

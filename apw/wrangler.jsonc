@@ -1,0 +1,12 @@
+{
+  "name": "american-pro-wrestling-wv",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "apw-site-data"
+    }
+  ]
+}
